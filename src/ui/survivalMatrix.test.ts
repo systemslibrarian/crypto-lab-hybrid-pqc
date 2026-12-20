@@ -16,7 +16,7 @@ describe('survival matrix', () => {
     // No break → all secure.
     expect(cellClass(0, 0)).toContain('status-secure');
     expect(cellClass(0, 2)).toContain('status-secure');
-    // Quantum computer → classical broken, hybrid holds.
+    // Q-Day scenario → classical broken, hybrid holds.
     expect(cellClass(1, 0)).toContain('status-broken');
     expect(cellClass(1, 2)).toContain('status-hedge-holding');
     // Both → hybrid broken too.

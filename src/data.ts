@@ -12,7 +12,7 @@ export interface WhyPoint {
 export const WHY_HYBRID: WhyPoint[] = [
   {
     heading: 'We are mid-migration',
-    body: 'A cryptographically relevant quantum computer (CRQC) does not exist yet, but encrypted traffic captured today can be stored and decrypted later once one does — the "harvest now, decrypt later" threat. So long-lived secrets need PQ protection now, even though the PQ algorithms are young.',
+    body: 'Quantum computers already exist. Q-Day would require a cryptographically relevant quantum computer (CRQC) capable of breaking deployed public-key systems. No one has publicly demonstrated that capability. Traffic recorded today could still be sensitive then, which is why migration matters now.',
   },
   {
     heading: 'Pure PQ is a young bet',

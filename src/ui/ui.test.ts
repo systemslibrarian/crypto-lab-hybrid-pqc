@@ -49,7 +49,8 @@ describe('UI smoke', () => {
   it('breaking the classical half: classical broken, hybrid still holds', () => {
     const { root } = mount();
     clickByText(root, 'Establish all three');
-    // flip the "quantum computer exists" switch
+    // The switch models a capability beyond today's public hardware.
+    expect(root.textContent).toContain('Q-Day scenario');
     (root.querySelector('#break-classical') as HTMLInputElement).checked = true;
     (root.querySelector('#break-classical') as HTMLInputElement).dispatchEvent(new Event('change'));
 

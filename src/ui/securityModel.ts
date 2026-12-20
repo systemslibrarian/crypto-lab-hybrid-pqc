@@ -127,7 +127,7 @@ export function buildSecurityModel(store: Store): HTMLElement {
     ]),
     legend,
     el('div', { class: 'switches' }, [
-      toggle('break-classical', 'classicalBroken', 'Quantum computer exists', 'Models a Shor-capable computer: discloses classical secrets'),
+      toggle('break-classical', 'classicalBroken', 'Q-Day scenario', 'Assume a sufficiently large, fault-tolerant quantum computer can break the classical component'),
       toggle('break-pq', 'pqBroken', 'Lattices fall', 'Models a component compromise: discloses PQ secrets'),
     ]),
     summary,

@@ -25,7 +25,7 @@ describe('guided tour', () => {
     expect(store.state.threats).toEqual({ classicalBroken: false, pqBroken: false });
 
     click(sec, 'Next'); // step 1
-    click(sec, 'Next'); // step 2 — quantum computer arrives
+    click(sec, 'Next'); // step 2 — Q-Day scenario
     expect(store.state.step).toBe(2);
     expect(store.state.threats).toEqual({ classicalBroken: true, pqBroken: false });
 

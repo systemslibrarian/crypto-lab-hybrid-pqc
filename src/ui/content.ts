@@ -24,7 +24,7 @@ export function buildHero(): HTMLElement {
     el('aside', { class: 'cl-hero-why', 'aria-label': 'Why it matters' }, [
       el('span', { class: 'cl-hero-why-label' }, 'WHY IT MATTERS'),
       el('p', { class: 'cl-hero-why-text' },
-        'A “harvest now, decrypt later” adversary stores traffic for a future cryptographically relevant quantum computer. A carefully constructed hybrid can hedge against failure of either component; protocol design and implementation still matter.',
+        'Quantum computers already exist. The Q-Day switch assumes a machine can break the classical component at real key sizes. A carefully constructed hybrid can hedge against failure of either component; protocol design and implementation still matter.',
       ),
     ]),
   ]);
