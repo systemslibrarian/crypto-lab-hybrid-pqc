@@ -12,7 +12,7 @@ export interface WhyPoint {
 export const WHY_HYBRID: WhyPoint[] = [
   {
     heading: 'We are mid-migration',
-    body: 'Quantum computers already exist. Q-Day would require a cryptographically relevant quantum computer (CRQC) capable of breaking deployed public-key systems. No one has publicly demonstrated that capability. Traffic recorded today could still be sensitive then, which is why migration matters now.',
+    body: 'Quantum computers already exist. Fault tolerance limits errors. Q-Day requires a cryptographically relevant quantum computer (CRQC) with enough capacity and speed to break a deployed public-key system. No one has publicly demonstrated that capability. Traffic recorded today could still be sensitive then, which is why migration matters now.',
   },
   {
     heading: 'Pure PQ is a young bet',
