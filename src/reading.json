@@ -1,0 +1,42 @@
+[
+  {
+    "label": "X25519 key agreement",
+    "citation": "A. Langley, M. Hamburg, S. Turner. Elliptic Curves for Security. 2016.",
+    "doi": "10.17487/RFC7748",
+    "catalogId": "CL18696",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining RFC for the X25519 component."
+  },
+  {
+    "label": "ML-KEM encapsulation",
+    "citation": "National Institute of Standards and Technology (US). Module-lattice-based key-encapsulation mechanism standard. 2024.",
+    "doi": "10.6028/NIST.FIPS.203",
+    "catalogId": "CL11489",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining standard for the ML-KEM component."
+  },
+  {
+    "label": "ML-DSA signatures",
+    "citation": "National Institute of Standards and Technology (US). Module-lattice-based digital signature standard. 2024.",
+    "doi": "10.6028/NIST.FIPS.204",
+    "catalogId": "CL11488",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining standard for the ML-DSA component."
+  },
+  {
+    "label": "Ed25519 signatures",
+    "citation": "S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). 2017.",
+    "doi": "10.17487/RFC8032",
+    "catalogId": "CL18623",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining RFC for the Ed25519 component."
+  },
+  {
+    "label": "HKDF key derivation",
+    "citation": "H. Krawczyk, P. Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). 2010.",
+    "doi": "10.17487/RFC5869",
+    "catalogId": "CL18604",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for the HKDF step used by the lab’s teaching combiner; this link does not certify the custom composition."
+  }
+]

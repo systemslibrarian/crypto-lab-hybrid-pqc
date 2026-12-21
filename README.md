@@ -42,3 +42,17 @@ No environment variables are needed — everything runs client-side with no back
 ---
 
 *"Whether you eat or drink, or whatever you do, do all to the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **X25519 key agreement.** A. Langley, M. Hamburg, S. Turner. Elliptic Curves for Security. 2016. [doi:10.17487/RFC7748](https://doi.org/10.17487/RFC7748). Defining RFC for the X25519 component.
+- **ML-KEM encapsulation.** National Institute of Standards and Technology (US). Module-lattice-based key-encapsulation mechanism standard. 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). Defining standard for the ML-KEM component.
+- **ML-DSA signatures.** National Institute of Standards and Technology (US). Module-lattice-based digital signature standard. 2024. [doi:10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204). Defining standard for the ML-DSA component.
+- **Ed25519 signatures.** S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). 2017. [doi:10.17487/RFC8032](https://doi.org/10.17487/RFC8032). Defining RFC for the Ed25519 component.
+- **HKDF key derivation.** H. Krawczyk, P. Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). 2010. [doi:10.17487/RFC5869](https://doi.org/10.17487/RFC5869). Reference for the HKDF step used by the lab’s teaching combiner; this link does not certify the custom composition.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
