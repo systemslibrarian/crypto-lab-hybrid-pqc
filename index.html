@@ -170,17 +170,36 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Standards defining the existing key-agreement, signature and key-derivation components.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>X25519 key agreement.</strong> A. Langley, M. Hamburg, S. Turner. Elliptic Curves for Security. 2016. <a href="https://doi.org/10.17487/RFC7748" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC7748</a>. Defining RFC for the X25519 component.</li>
-      <li role="listitem"><strong>ML-KEM encapsulation.</strong> National Institute of Standards and Technology (US). Module-lattice-based key-encapsulation mechanism standard. 2024. <a href="https://doi.org/10.6028/NIST.FIPS.203" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.203</a>. Defining standard for the ML-KEM component.</li>
-      <li role="listitem"><strong>ML-DSA signatures.</strong> National Institute of Standards and Technology (US). Module-lattice-based digital signature standard. 2024. <a href="https://doi.org/10.6028/NIST.FIPS.204" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.204</a>. Defining standard for the ML-DSA component.</li>
-      <li role="listitem"><strong>Ed25519 signatures.</strong> S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). 2017. <a href="https://doi.org/10.17487/RFC8032" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC8032</a>. Defining RFC for the Ed25519 component.</li>
-      <li role="listitem"><strong>HKDF key derivation.</strong> H. Krawczyk, P. Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). 2010. <a href="https://doi.org/10.17487/RFC5869" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC5869</a>. Reference for the HKDF step used by the lab’s teaching combiner; this link does not certify the custom composition.</li>
+      <li><strong>X25519 key agreement.</strong> A. Langley, M. Hamburg, S. Turner. Elliptic Curves for Security. 2016. <a href="https://doi.org/10.17487/RFC7748" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC7748</a>. Defining RFC for the X25519 component.</li>
+      <li><strong>ML-KEM encapsulation.</strong> National Institute of Standards and Technology (US). Module-lattice-based key-encapsulation mechanism standard. 2024. <a href="https://doi.org/10.6028/NIST.FIPS.203" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.203</a>. Defining standard for the ML-KEM component.</li>
+      <li><strong>ML-DSA signatures.</strong> National Institute of Standards and Technology (US). Module-lattice-based digital signature standard. 2024. <a href="https://doi.org/10.6028/NIST.FIPS.204" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.204</a>. Defining standard for the ML-DSA component.</li>
+      <li><strong>Ed25519 signatures.</strong> S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). 2017. <a href="https://doi.org/10.17487/RFC8032" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC8032</a>. Defining RFC for the Ed25519 component.</li>
+      <li><strong>HKDF key derivation.</strong> H. Krawczyk, P. Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). 2010. <a href="https://doi.org/10.17487/RFC5869" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC5869</a>. Reference for the HKDF step used by the lab’s teaching combiner; this link does not certify the custom composition.</li>
+      <li><strong>Original KEM combiner paper.</strong> F. Giacon, F. Heuer, B. Poettering. KEM Combiners. Public-Key Cryptography – PKC 2018, Springer, 2018, pp. 190–218. <a href="https://doi.org/10.1007/978-3-319-76578-5_7" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-319-76578-5_7</a>. Asks how to join several KEMs, any of which may prove insecure, into one KEM that stays secure while at least one of them does; the lab’s HKDF combiner, which feeds both shared secrets and both ciphertexts into the key derivation, is a teaching instance of that idea.</li>
+      <li><strong>Hybrid signature combiners.</strong> N. Bindel, U. Herath, M. McKague, D. Stebila. Transitioning to a Quantum-Resistant Public Key Infrastructure. Post-Quantum Cryptography – PQCrypto 2017, Springer, 2017, pp. 384–405. <a href="https://doi.org/10.1007/978-3-319-59879-6_22" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-319-59879-6_22</a>. Compares ways to combine a classical and a post-quantum signature into one hybrid and asks when the result stays unforgeable; the lab’s Ed25519 + ML-DSA-65 signature, accepted only when both halves verify, is the plain concatenation case.</li>
+      <li><strong>Quantum attack behind the Q-Day switch.</strong> P. W. Shor. Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer. SIAM Journal on Computing 26(5), 1997, pp. 1484–1509. <a href="https://doi.org/10.1137/s0097539795293172" target="_blank" rel="noopener noreferrer">doi:10.1137/s0097539795293172</a>. Gives polynomial-time algorithms for factoring and discrete logarithms on a hypothetical quantum computer; the Q-Day switch assumes a machine that can run this attack on the X25519 and Ed25519 halves, which the trade-off table marks as broken by Shor.</li>
+      <li><strong>Classical break of a post-quantum KEM.</strong> W. Castryck, T. Decru. An Efficient Key Recovery Attack on SIDH. Advances in Cryptology – EUROCRYPT 2023, Springer, 2023, pp. 423–447. <a href="https://doi.org/10.1007/978-3-031-30589-4_15" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-031-30589-4_15</a>. Recovers secret keys of SIDH, the isogeny exchange inside the post-quantum KEM SIKE, on an ordinary computer: a real case of what the Lattices fall switch models, a young post-quantum component failing while a classical half paired with it would still hold.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+    <!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-hybrid-wire/">Hybrid Wire</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-hybrid-sign/">Hybrid Sign</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-pq-tls-handshake/">PQ TLS Handshake</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-hybrid-guide/">Hybrid Guide</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-harvest-vault/">Harvest Vault</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-kyber-vault/">Kyber Vault</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <footer class="scripture-footer">
       <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>

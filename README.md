@@ -47,12 +47,31 @@ No environment variables are needed — everything runs client-side with no back
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **X25519 key agreement.** A. Langley, M. Hamburg, S. Turner. Elliptic Curves for Security. 2016. [doi:10.17487/RFC7748](https://doi.org/10.17487/RFC7748). Defining RFC for the X25519 component.
 - **ML-KEM encapsulation.** National Institute of Standards and Technology (US). Module-lattice-based key-encapsulation mechanism standard. 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). Defining standard for the ML-KEM component.
 - **ML-DSA signatures.** National Institute of Standards and Technology (US). Module-lattice-based digital signature standard. 2024. [doi:10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204). Defining standard for the ML-DSA component.
 - **Ed25519 signatures.** S. Josefsson, I. Liusvaara. Edwards-Curve Digital Signature Algorithm (EdDSA). 2017. [doi:10.17487/RFC8032](https://doi.org/10.17487/RFC8032). Defining RFC for the Ed25519 component.
 - **HKDF key derivation.** H. Krawczyk, P. Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). 2010. [doi:10.17487/RFC5869](https://doi.org/10.17487/RFC5869). Reference for the HKDF step used by the lab’s teaching combiner; this link does not certify the custom composition.
+- **Original KEM combiner paper.** F. Giacon, F. Heuer, B. Poettering. KEM Combiners. Public-Key Cryptography – PKC 2018, Springer, 2018, pp. 190–218. [doi:10.1007/978-3-319-76578-5_7](https://doi.org/10.1007/978-3-319-76578-5_7). Asks how to join several KEMs, any of which may prove insecure, into one KEM that stays secure while at least one of them does; the lab’s HKDF combiner, which feeds both shared secrets and both ciphertexts into the key derivation, is a teaching instance of that idea.
+- **Hybrid signature combiners.** N. Bindel, U. Herath, M. McKague, D. Stebila. Transitioning to a Quantum-Resistant Public Key Infrastructure. Post-Quantum Cryptography – PQCrypto 2017, Springer, 2017, pp. 384–405. [doi:10.1007/978-3-319-59879-6_22](https://doi.org/10.1007/978-3-319-59879-6_22). Compares ways to combine a classical and a post-quantum signature into one hybrid and asks when the result stays unforgeable; the lab’s Ed25519 + ML-DSA-65 signature, accepted only when both halves verify, is the plain concatenation case.
+- **Quantum attack behind the Q-Day switch.** P. W. Shor. Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer. SIAM Journal on Computing 26(5), 1997, pp. 1484–1509. [doi:10.1137/s0097539795293172](https://doi.org/10.1137/s0097539795293172). Gives polynomial-time algorithms for factoring and discrete logarithms on a hypothetical quantum computer; the Q-Day switch assumes a machine that can run this attack on the X25519 and Ed25519 halves, which the trade-off table marks as broken by Shor.
+- **Classical break of a post-quantum KEM.** W. Castryck, T. Decru. An Efficient Key Recovery Attack on SIDH. Advances in Cryptology – EUROCRYPT 2023, Springer, 2023, pp. 423–447. [doi:10.1007/978-3-031-30589-4_15](https://doi.org/10.1007/978-3-031-30589-4_15). Recovers secret keys of SIDH, the isogeny exchange inside the post-quantum KEM SIKE, on an ordinary computer: a real case of what the Lattices fall switch models, a young post-quantum component failing while a classical half paired with it would still hold.
 
 <!-- END GENERATED FURTHER READING -->
 
 The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Hybrid Wire](https://systemslibrarian.github.io/crypto-lab-hybrid-wire/)
+- [Hybrid Sign](https://systemslibrarian.github.io/crypto-lab-hybrid-sign/)
+- [PQ TLS Handshake](https://systemslibrarian.github.io/crypto-lab-pq-tls-handshake/)
+- [Hybrid Guide](https://systemslibrarian.github.io/crypto-lab-hybrid-guide/)
+- [Harvest Vault](https://systemslibrarian.github.io/crypto-lab-harvest-vault/)
+- [Kyber Vault](https://systemslibrarian.github.io/crypto-lab-kyber-vault/)
+
+<!-- END GENERATED RELATED DEMOS -->
