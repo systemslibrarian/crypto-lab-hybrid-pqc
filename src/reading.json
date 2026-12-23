@@ -53,7 +53,7 @@
     "doi": "10.1007/978-3-319-59879-6_22",
     "catalogId": "EP2017-0460",
     "checkedUtc": "2026-12-23",
-    "note": "Compares ways to combine a classical and a post-quantum signature into one hybrid and asks when the result stays unforgeable; the lab’s Ed25519 + ML-DSA-65 signature, accepted only when both halves verify, is the plain concatenation case."
+    "note": "Proposes combiners that join a classical and a post-quantum signature into one hybrid signature for a public key infrastructure moving to post-quantum keys; the lab’s Ed25519 + ML-DSA-65 signature, a plain concatenation accepted only when both halves verify, is the simplest such hybrid."
   },
   {
     "label": "Quantum attack behind the Q-Day switch",
@@ -69,6 +69,6 @@
     "doi": "10.1007/978-3-031-30589-4_15",
     "catalogId": "CL235",
     "checkedUtc": "2026-12-23",
-    "note": "Recovers secret keys of SIDH, the isogeny exchange inside the post-quantum KEM SIKE, on an ordinary computer: a real case of what the Lattices fall switch models, a young post-quantum component failing while a classical half paired with it would still hold."
+    "note": "Recovers SIDH secret keys on a classical computer, the attack that broke the post-quantum KEM SIKE: not a lattice scheme, but the real precedent for the Lattices fall switch, a young post-quantum component failing while a classical half paired with it would still hold."
   }
 ]

@@ -105,7 +105,7 @@
       "citation": "F. Giacon, F. Heuer, B. Poettering. KEM Combiners. Public-Key Cryptography – PKC 2018, Springer, 2018, pp. 190–218.",
       "checkedUtc": "2026-12-23",
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-319-76578-5_7",
-      "note": "Title, year and first author match the Master Catalog row. OpenAlex has no abstract for this DOI; the note states only the combiner question the paper's title and the lab's own HKDF combiner text describe."
+      "note": "Title, year and first author match the Master Catalog row. OpenAlex has no abstract for this DOI; the note follows how the OpenAlex abstracts of 10.23919/isita.2018.8664317 and 10.62056/ah890lmol describe this paper: KEM combiners that join ingredient KEMs into one KEM that stays secure while at least one of them is secure."
     },
     {
       "catalogId": "EP2017-0460",
@@ -124,7 +124,7 @@
       "citation": "N. Bindel, U. Herath, M. McKague, D. Stebila. Transitioning to a Quantum-Resistant Public Key Infrastructure. Post-Quantum Cryptography – PQCrypto 2017, Springer, 2017, pp. 384–405.",
       "checkedUtc": "2026-12-23",
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-319-59879-6_22",
-      "note": "Title, year and first author match the Master Catalog row. OpenAlex has no abstract for this DOI; the note keeps to the paper's study of hybrid signature combiners and their unforgeability."
+      "note": "Title, year and first author match the Master Catalog row. OpenAlex has no abstract for this DOI; the note keeps to the catalog row (post-quantum migration, X.509) and to the OpenAlex abstract of 10.1109/iaecst64597.2024.11117218, which builds on the hybrid signature combiner proposed by Bindel et al."
     },
     {
       "catalogId": "ARX-quant-ph-9508027v2",
@@ -157,7 +157,7 @@
       "citation": "W. Castryck, T. Decru. An Efficient Key Recovery Attack on SIDH. Advances in Cryptology – EUROCRYPT 2023, Springer, 2023, pp. 423–447.",
       "checkedUtc": "2026-12-23",
       "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-031-30589-4_15",
-      "note": "The Master Catalog row is IACR ePrint 2022/975 (2022), with no DOI; this DOI is its published EUROCRYPT 2023 version, with the same title and authors. OpenAlex has no abstract for it; the note keeps to the key-recovery attack on SIDH and SIKE that the title and the catalog row record."
+      "note": "The Master Catalog row is IACR ePrint 2022/975 (2022), with no DOI; this DOI is its published EUROCRYPT 2023 version, with the same title and authors. OpenAlex has no abstract for it; the note keeps to the catalog row (an attack that breaks SIKE by key recovery) and to the OpenAlex abstract of 10.1109/access.2026.3660893, which says the Castryck-Decru key recovery attack made SIDH vulnerable to polynomial-time attacks on classical computers."
     }
   ]
 }
