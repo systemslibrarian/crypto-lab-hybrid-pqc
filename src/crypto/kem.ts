@@ -142,10 +142,13 @@ const COMBINER_INFO = utf8ToBytes('cl-hybrid-kem-x25519-mlkem768-v1');
  * KEM combiner. Concatenates the two shared secrets as input keying material
  * and binds BOTH ciphertexts into the KDF context, then squeezes 32 bytes.
  *
- * Security property (the whole point of the lab): HKDF is a PRF, so the output
- * is indistinguishable from random to anyone missing *either* input secret.
- * Break one algorithm and you still can't compute this — you'd have to break
- * both. This mirrors the concatenation combiners in the IETF hybrid KEX drafts.
+ * Security property (the whole point of the lab): the output should look
+ * random to anyone missing *either* input secret. That is an assumption about
+ * HKDF-Extract, not a consequence of HKDF being a PRF: with no salt it is HMAC
+ * keyed with zeros over ssX || ssMlkem, and the argument treats it as a dual
+ * PRF (or a random oracle) in whichever half stays secret. Under that
+ * assumption, breaking one algorithm is not enough to compute the key. This
+ * mirrors the concatenation combiners in the IETF hybrid KEX drafts.
  */
 export function combineKem(
   ssX: Uint8Array,
